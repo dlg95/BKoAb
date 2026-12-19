@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 · DOC-001 · Runde 2
+
+Regeln in AGENTS.md gebündelt. Die Prüfung kontrolliert Freigabevermerk, Vollständigkeit und frühere Fassungen. Siehe [Entwicklungsplan](docs/Entwicklungsplan/aktuell.md).
+
 ## 2026-12-19 · DOC-001 · Runde 1
 
 Freigegeben. Plan, langfristige Ziele und Änderungen erhalten getrennte Versionsverläufe. Siehe [Entwicklungsplan](docs/Entwicklungsplan/aktuell.md).
