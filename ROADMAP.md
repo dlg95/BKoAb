@@ -1,5 +1,9 @@
 # BKoAb — Roadmap
 
+## 2026-12-19 · DOC-001 · Runde 1
+
+Freigegeben. Plan, langfristige Ziele und Änderungen erhalten getrennte Versionsverläufe. Siehe [Entwicklungsplan](docs/Entwicklungsplan/aktuell.md).
+
 Stand: Oktober 2026 · Was umgesetzt ist, steht im [CHANGELOG](CHANGELOG.md).
 
 **Produktfokus:** WG-Wohnungen mit Abrechnung pro Mietpartei (Standard-Verteilerquote:
