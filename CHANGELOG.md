@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 · DOC-001 · Runde 1
+
+Freigegeben. Plan, langfristige Ziele und Änderungen erhalten getrennte Versionsverläufe. Siehe [Entwicklungsplan](docs/Entwicklungsplan/aktuell.md).
+
 Alle nennenswerten Änderungen an BKoAb werden in dieser Datei dokumentiert.
 
 Das Format basiert auf [Keep a Changelog 1.1.0](https://keepachangelog.com/de/1.1.0/),
